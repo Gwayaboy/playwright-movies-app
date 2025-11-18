@@ -1,1 +1,79 @@
-[]
+[
+  {
+    "description": "    As a movie fan\n    I want to search for a movie by title\n    So that I can quickly find the movie I want to watch",
+    "elements": [
+      {
+        "description": "",
+        "id": "movie-search;searching-for-a-movie-that-exists",
+        "keyword": "Scenario",
+        "line": 6,
+        "name": "Searching for a movie that exists",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2623337600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "the user is on the web movies app landing page",
+            "match": {
+              "location": "features\\step_definitions\\movie-search.steps.js:43"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2023029299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 8,
+            "name": "the user searches for \"Sonic the Hedgehog 3\"",
+            "match": {
+              "location": "features\\step_definitions\\movie-search.steps.js:47"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 41187254400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 9,
+            "name": "the user should see results related to \"Sonic the Hedgehog 3\"",
+            "match": {
+              "location": "features\\step_definitions\\movie-search.steps.js:60"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 41440399
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 26964832299
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "movie-search",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Movie Search",
+    "tags": [],
+    "uri": "features\\movie-search.feature"
+  }
+]

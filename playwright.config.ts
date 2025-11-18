@@ -68,6 +68,11 @@ export default defineConfig({
       testDir: 'tests/logged-out',
       use: { ...devices['Desktop Chrome'] },
     },
+    {
+      name: 'api-tests',
+      testDir: 'tests/api',
+      use: { ...devices['Desktop Chrome'] },
+    },
 
     /* Test against mobile viewports. */
     // {
